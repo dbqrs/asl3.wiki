@@ -8,8 +8,6 @@
   />
 </p>
 
-<h1 align="center">AllStarLink 3 Debian PC Installer</h1>
-
 > \[!IMPORTANT]
 > You **must** be logged in as the **root** user.
 
