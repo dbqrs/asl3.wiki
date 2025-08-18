@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="[logo200.png](https://github.com/dbqrs/asl3/blob/main/logo.png)"
+    src="[logo200.png](https://github.com/dbqrs/asl3/blob/321d97e0f748f873e92b4c3607e819e3bf3eb061/logo.png)"
     alt="Unofficial ASL3/Debian Logo"
     title="ASL3 / Debian"
     width="131"
