@@ -3,7 +3,7 @@
     src="https://github.com/dbqrs/asl3/blob/321d97e0f748f873e92b4c3607e819e3bf3eb061/logo.png"
     alt="Unofficial ASL3/Debian Logo"
     title="ASL3 / Debian"
-    width="210"
-    height="200"
+    width="419"
+    height="400"
   />
 </p>
