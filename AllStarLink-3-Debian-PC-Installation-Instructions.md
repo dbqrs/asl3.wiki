@@ -12,7 +12,7 @@
 > If you didn’t set a static IP during install of Debian, I highly recommend you do that **before** running the installer.
 > See [this guide](#configure-a-static-ip-address-in-debian-12-linux) for an easy how to.
 
-> \[!TIP]
+> \[!WARNING]
 > Review the installer script before running it: [https://asl.dbqrs.com](https://asl.dbqrs.com)
 
 > \[!NOTE]
