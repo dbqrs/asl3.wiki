@@ -28,6 +28,11 @@
 
 ---
 
+## Install Debian 12 for AllStarLink
+[![Install Debian 12 for AllStarLink](https://img.youtube.com/vi/OND_Ea3YM8o/0.jpg)](https://www.youtube.com/watch?v=OND_Ea3YM8o)
+
+---
+
 ### 1) Install `curl`
 
 ```bash
