@@ -9,9 +9,6 @@
 </p>
 
 > \[!IMPORTANT]
-> You **must** be logged in as the **root** user. At the command line type: **su -**  then enter the root passowrd you created when you installed Debian.
-
-> \[!IMPORTANT]
 > If you didn’t set a static IP during install of Debian, I highly recommend you do that **before** running the installer.
 > See [this guide](#configure-a-static-ip-address-in-debian-12-linux) for an easy how to.
 
@@ -29,9 +26,13 @@
 ---
 
 ## Install Debian 12 for AllStarLink
-[![Install Debian 12 for AllStarLink](https://img.youtube.com/vi/OND_Ea3YM8o/0.jpg)](https://www.youtube.com/embed/OND_Ea3YM8o)
+[Install Debian 12 for AllStarLink](https://www.youtube.com/watch?v=OND_Ea3YM8o) - This video will walk you through the installation of Debian. 
 
 ---
+## Install AllStarLink 3
+
+> \[!IMPORTANT]
+> You **must** be logged in as the **root** user. At the command line type: **su -**  then enter the root passowrd you created when you installed Debian.
 
 ### 1) Install `curl`
 
