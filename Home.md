@@ -12,13 +12,9 @@
 
 # 📖 AllStarLink PC Installation Script
 
-Write Something Here
-
 </div>
 
 ---
-
-## 🚀 Table of Contents
 
 - [Table Of Contents](https://github.com/dbqrs/asl3/wiki)
 - [Debian PC Installation Instructions](https://github.com/dbqrs/asl3/wiki/Debian-PC-Installation-Instructions)
