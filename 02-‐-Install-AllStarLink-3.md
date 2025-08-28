@@ -8,7 +8,9 @@
 > \[!NOTE]
 > This script installs AllStarlink 3, Allmon 3, Cockpit, Sudo, and required dependencies. It automates the creation of a self-signed SSL certificate to enable HTTPS, valid for 10 years. It adds necessary system paths and creates a logfile located at /var/log/asl3_setup.log
 
-## Install AllStarLink 3
+---
+
+## Run Installation Script
 
 > \[!IMPORTANT]
 > You **must** be logged in as the **root** user. At the command line type: **su -**  then enter the root passowrd you created when you installed Debian.
