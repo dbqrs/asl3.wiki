@@ -1,18 +1,11 @@
-<p align="center">
-  <img
-    src="https://github.com/dbqrs/asl3/blob/321d97e0f748f873e92b4c3607e819e3bf3eb061/logo.png"
-    alt="Unofficial ASL3/Debian Logo"
-    title="ASL3 / Debian"
-    width="100"
-    height="96"
-  />
-</p>
-
-<div align="center">
-
-# AllStarLink PC Installation Script
-
-</div>
+<h1 align="center">
+  <img src="https://github.com/dbqrs/asl3/blob/3b18489a766c05027136cbef806c8a5d5c76fbb6/logo200.png" 
+       alt="Unofficial ASL3/Debian Logo" 
+       title="ASL3 / Debian" 
+       width="26" 
+       style="vertical-align:middle; margin-right:10px;">
+  AllStarLink PC Installation Script
+</h1>
 
 ---
 
