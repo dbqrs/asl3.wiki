@@ -11,6 +11,7 @@
 
 - [Table Of Contents](https://github.com/dbqrs/asl3/wiki)
 - [01 - Debian PC Installation Instructions](https://github.com/dbqrs/asl3/wiki/01-%E2%80%90-Debian-PC-Installation-Instructions)
+- [02 - Install AllStarLink 3](https://github.com/dbqrs/asl3/wiki/02-%E2%80%90-Install-AllStarLink-3)
 - [03 - Configure a Static IO Address](https://github.com/dbqrs/asl3/wiki/03-%E2%80%90-Configure-a-Static-IP-Address)
 - [04 - Setting up AllStarLink 3 with a Shari PI](https://github.com/dbqrs/asl3/wiki/04-%E2%80%90-Setting-up-AllStarLink-3-with-a-Shari-PI)
 
