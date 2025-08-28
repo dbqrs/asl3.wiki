@@ -10,9 +10,9 @@
 
 <div align="center">
 
-# 📖 AllStarLink PC installation Script
+# 📖 AllStarLink PC Installation Script
 
-Write Something HEre
+Write Something Here
 
 </div>
 
@@ -20,11 +20,10 @@ Write Something HEre
 
 ## 🚀 Table of Contents
 
-- [Overview](Overview)
-- [Getting Started](Getting-Started)
-- [Guides](Guides)
-- [API Reference](API-Reference)
-- [FAQ](FAQ)
+- [Table Of Contents](https://github.com/dbqrs/asl3/wiki)
+- [Debian PC Installation Instructions](https://github.com/dbqrs/asl3/wiki/Debian-PC-Installation-Instructions)
+- [Configure a Static IO Address](https://github.com/dbqrs/asl3/wiki/Configure-a-Static-IP-Address)
+- [Setting up AllStarLink 3 with a Shari PI](https://github.com/dbqrs/asl3/wiki/Setting-up-AllStarLink-3-with-a-Shari-PI)
 
 ---
 
