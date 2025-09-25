@@ -65,7 +65,11 @@ Restart allmon3 to accept new login/password.
 ```bash
 sudo systemctl restart allmon3 
 ```  
-
+  
+  
+  
+  
+  
 ### 6) Add your user to sudo (optional)
 
 While still logged in as root, you can add your username to sudo for convenience later. This is the username you setup when installing Debian.  
