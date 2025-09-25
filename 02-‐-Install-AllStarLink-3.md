@@ -49,10 +49,11 @@ For best results download and install the SSL Cert into the browser of your choi
 
 ### 5) Add your user to sudo (optional)
 
-While still logged in as root, you can add your username to sudo for convenience later.
+While still logged in as root, you can add your username to sudo for convenience later. This is the username you setup when installing Debian.  
 
 ```bash
 /sbin/adduser USERNAME sudo 
 ```
-
+example, with username demo:
+[sudo](https://github.com/dbqrs/asl3/blob/main/sudo.png)
 
