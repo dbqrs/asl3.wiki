@@ -13,7 +13,7 @@
 ## Run Installation Script
 
 > \[!IMPORTANT]
-> You **must** be logged in as the **root** user. At the command line type: **su -**  then enter the root passowrd you created when you installed Debian.
+> You **must** be logged in as the **root** user. At the command line type: **su -**  then enter the root password you created when you installed Debian.
 
 ### 1) Install `curl`
 
