@@ -28,14 +28,11 @@ curl -sSL https://asl.dbqrs.com | bash
 
 ### 3) After Installation Download SSL Certificate
 
-============================================================
+When the installation is finished you will see a message similar to this:
 
- Done.
-  - HTTPS URL(s):
-    https://192.168.51.111/
-    https://asl3/
-  - Install this CA on client devices: http://192.168.51.111/host-local-ca.crt
-  - Cert SANs: IP:192.168.51.111,DNS:asl3
-  - IP assignment detected: dhcp
 
-============================================================
+
+https://192.168.51.111/ **<-- this is the AllStarLink 3 homepage**
+http://192.168.51.111/host-local-ca.crt **<-- this is the download URL for the SSL Cert**
+
+If you do not install the SSL Cert you will be presented with a security warning. 
