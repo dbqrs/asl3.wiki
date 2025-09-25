@@ -44,7 +44,7 @@ If you do not install the SSL Cert you will be presented with a security warning
 
 For Best results download and install the SSL Cert into the browser of your choice. 
 
-[Chrome](https://support.securly.com/hc/en-us/articles/206081828-Filter-How-to-manually-install-the-Securly-SSL-certificate-in-Chrome)
+[Chrome](https://support.securly.com/hc/en-us/articles/206081828-Filter-How-to-manually-install-the-Securly-SSL-certificate-in-Chrome)  
 [Firefox](https://docs.titanhq.com/en/3834-importing-ssl-certificate-in-mozilla-firefox.html)
 
 
