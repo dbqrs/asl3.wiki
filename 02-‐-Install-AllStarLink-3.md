@@ -51,17 +51,17 @@ For best results download and install the SSL Cert into the browser of your choi
 
 ### 5) Set the password for Allmon3  
 
-Remove the default login/password.
+   1. Remove the default login/password.
 ```bash
 sudo allmon3-passwd --delete allmon3
 ```  
 
-Set the new user login and password. You can change **allmon3** to the username of your choice or leave it as is.
+   2. Set the new user login and password. You can change **allmon3** to the username of your choice or leave it as is.
 ```bash
 sudo allmon3-passwd allmon3
 ```  
 
-Restart allmon3 to accept new login/password.
+   3. Restart allmon3 to accept new login/password.
 ```bash
 sudo systemctl restart allmon3 
 ```  
