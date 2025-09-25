@@ -29,6 +29,7 @@ curl -sSL https://asl.dbqrs.com | bash
 ### 3) After Installation Download SSL Certificate
 
 ============================================================
+
  Done.
   - HTTPS URL(s):
     https://192.168.51.111/
@@ -36,4 +37,5 @@ curl -sSL https://asl.dbqrs.com | bash
   - Install this CA on client devices: http://192.168.51.111/host-local-ca.crt
   - Cert SANs: IP:192.168.51.111,DNS:asl3
   - IP assignment detected: dhcp
+
 ============================================================
