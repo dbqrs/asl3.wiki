@@ -2,7 +2,7 @@
 > If you didn’t set a static IP during install of Debian, I highly recommend you do that **before** running the installer.
 > See [this guide](https://github.com/dbqrs/asl3/wiki/03-%E2%80%90-Configure-a-Static-IP-Address) for an easy how to.
 
-> \[!WARNING]
+> \[!CAUTION]
 > Review the installer script before running it: [https://asl.dbqrs.com](https://asl.dbqrs.com)
 
 > \[!NOTE]
