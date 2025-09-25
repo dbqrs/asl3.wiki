@@ -49,7 +49,11 @@ For best results download and install the SSL Cert into the browser of your choi
 [Chrome](https://support.securly.com/hc/en-us/articles/206081828-Filter-How-to-manually-install-the-Securly-SSL-certificate-in-Chrome)  
 [Firefox](https://docs.titanhq.com/en/3834-importing-ssl-certificate-in-mozilla-firefox.html)  
 
-### 5) Add your user to sudo (optional)
+### 5) Set the password for Allmon3  
+
+
+
+### 6) Add your user to sudo (optional)
 
 While still logged in as root, you can add your username to sudo for convenience later. This is the username you setup when installing Debian.  
 
