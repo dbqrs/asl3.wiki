@@ -11,7 +11,7 @@
 ## Download Links
 [debian-12.12.0-amd64-netinst.iso](https://cdimage.debian.org/cdimage/archive/12.12.0/amd64/iso-cd/debian-12.12.0-amd64-netinst.iso) - Debain 13 was released on 2025/08/09, but is not yet compatible with the current AllStarLink packages. Debian 12 users can expect security updates and support until 2028/06/30.
 
-[Rufus bootable USB creator](https://rufus.ie/en/)
+[Rufus bootable USB drive creator](https://rufus.ie/en/)
 
 ---
 
