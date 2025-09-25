@@ -54,6 +54,6 @@ While still logged in as root, you can add your username to sudo for convenience
 ```bash
 /sbin/adduser USERNAME sudo 
 ```
-example, with username demo:
-[sudo](https://github.com/dbqrs/asl3/blob/main/sudo.png)
+example, with username demo:  
+![sudo](https://github.com/dbqrs/asl3/blob/main/sudo.png)
 
