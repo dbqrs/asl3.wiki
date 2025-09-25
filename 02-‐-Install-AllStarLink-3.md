@@ -40,11 +40,11 @@ http://192.168.51.111/host-local-ca.crt **<-- this is the download URL for the S
 If you do not install the SSL Cert you will be presented with a security warning. 
 
 
-### 4)Install SSL Cert In Browser
+### 4) Install SSL Cert In Browser
 
-For Best results download and install the SSL Cert into the browser of your choice. 
+For best results download and install the SSL Cert into the browser of your choice. 
 
 [Chrome](https://support.securly.com/hc/en-us/articles/206081828-Filter-How-to-manually-install-the-Securly-SSL-certificate-in-Chrome)  
-[Firefox](https://docs.titanhq.com/en/3834-importing-ssl-certificate-in-mozilla-firefox.html)
+[Firefox](https://docs.titanhq.com/en/3834-importing-ssl-certificate-in-mozilla-firefox.html)  
 
 
