@@ -24,5 +24,20 @@ apt install -y curl
 
 ### 2) Run the installer
 
-```bash
 curl -sSL https://asl.dbqrs.com | bash
+
+### 3) After Installation Download SSL Certificate
+
+```bash
+============================================================
+ Done.
+  - HTTPS URL(s):
+    https://192.168.51.111/  **<<-- Link to the AllStarLink 3 Homepage**
+    
+    https://asl3/ **<<-- Ignore this**
+  - Install this CA on client devices: http://192.168.51.111/host-local-ca.crt **<<--SSL Certficate for Chrome, Firefox, Edge, etc..**
+  - Cert SANs: IP:192.168.51.111,DNS:asl3
+  - IP assignment detected: static
+****============================================================
+```
+
